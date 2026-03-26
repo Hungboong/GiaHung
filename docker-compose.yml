@@ -1,10 +1,8 @@
 services:
   app:
-    build:
-      context: .
-      dockerfile: Dockerfile
-    image: untitled-java-http:latest
+    image: hungdo2004/dogiahung:latest
+    pull_policy: always
     ports:
       - "8080:8080"
     environment:
-      PORT: 8080
+      PORT: "8080"
